@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import Header from "../../components/common/header";
 import Footer from "../../components/common/footer";
-import MountainAbout from "../../assets/mountain-about.jpg";
+import MountainAbout from "../../assets/home-background.jpg";
 import WebDesigner from "../../assets/web-designer.jpg";
 import TeamMeeting from "../../assets/team-meeting.jpg";
 import AboutBackground from "../../assets/about-background.jpg";
