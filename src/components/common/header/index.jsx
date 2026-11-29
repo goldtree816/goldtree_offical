@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import logo from "/goldtree.png";
+import logo from "/panchashil-logo.svg";
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -27,11 +27,11 @@ const Navbar = () => {
               <img
                 className="w-16 h-16 object-contain rounded-full"
                 src={logo}
-                alt="Love Nature Logo"
+                alt="Panchashil Group Logo"
               />
             </Link>
             <div>
-              <span className="text-md font-bold">GoldTree</span>
+              <span className="text-md font-bold">Panchashil Group</span>
             </div>
           </div>
 
@@ -50,9 +50,12 @@ const Navbar = () => {
                 {item.name}
               </Link>
             ))}
-            <button className="ml-6 bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-black font-semibold px-6 py-2 rounded-full text-sm shadow-md hover:shadow-lg transition-all duration-300 transform hover:scale-105">
-              GET THE GUIDE
-            </button>
+            <Link
+              to="/contact"
+              className="ml-6 bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-black font-semibold px-6 py-2 rounded-full text-sm shadow-md hover:shadow-lg transition-all duration-300 transform hover:scale-105"
+            >
+              CONTACT US
+            </Link>
           </div>
 
           {/* Mobile menu button */}
@@ -113,9 +116,13 @@ const Navbar = () => {
               {item.name}
             </Link>
           ))}
-          <button className="w-full bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-black font-semibold px-6 py-2 rounded-full text-sm shadow-md hover:shadow-lg transition-all duration-300 transform hover:scale-105">
-            GET THE GUIDE
-          </button>
+          <Link
+            to="/contact"
+            onClick={() => setIsMenuOpen(false)}
+            className="block w-full text-center bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-black font-semibold px-6 py-2 rounded-full text-sm shadow-md hover:shadow-lg transition-all duration-300 transform hover:scale-105"
+          >
+            CONTACT US
+          </Link>
         </div>
       </div>
     </nav>

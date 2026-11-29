@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logo from "/goldtree.png";
+import logo from "/panchashil-logo.svg";
 
 const Footer = () => {
   const navItems = [
@@ -16,7 +16,11 @@ const Footer = () => {
           {/* Logo */}
           <div className="flex-shrink-0">
             <Link to="/" className="flex items-center">
-              <img className="w-18 h-18 object-contain" src={logo} alt="logo" />
+              <img
+                className="w-18 h-18 object-contain"
+                src={logo}
+                alt="Panchashil Group logo"
+              />
             </Link>
           </div>
 
@@ -35,15 +39,15 @@ const Footer = () => {
 
           {/* Contact Info */}
           <div className="text-sm text-gray-600">
-            Love Nature by
-            <span className="font-medium text-gray-900">Team Nature</span>
+            <span className="font-medium text-gray-900">Panchashil Group</span>
+            <span> | Quality products, trusted partnerships</span>
           </div>
         </div>
 
         {/* Copyright */}
         <div className="mt-6 pt-6 border-t border-gray-200 text-center">
           <p className="text-sm text-gray-500">
-            © 2024 Love Nature. All rights reserved.
+            © {new Date().getFullYear()} Panchashil Group. All rights reserved.
           </p>
         </div>
       </div>
