@@ -5,6 +5,7 @@ import AgricultureImage from "../../assets/agriculture-photo.jpg";
 import ImportExportImage from "../../assets/trade-photo.jpg";
 import DistributionImage from "../../assets/distribution-photo.jpg";
 import RetailImage from "../../assets/retail-photo.jpg";
+import RealEstateImage from "../../assets/real-estate-photo.jpg";
 
 const businessAreas = [
   {
@@ -59,6 +60,19 @@ const businessAreas = [
     image: RetailImage,
     alt: "Clothing displayed in a retail shop",
   },
+  {
+    number: "05",
+    title: "Real Estate",
+    description:
+      "We develop and facilitate property opportunities through real estate development, construction, and property transactions.",
+    focus: [
+      "Property development",
+      "Construction opportunities",
+      "Buying and selling",
+    ],
+    image: RealEstateImage,
+    alt: "Modern residential property",
+  },
 ];
 
 const Services = () => (
@@ -93,8 +107,8 @@ const Services = () => (
             <p className="text-lg leading-relaxed text-slate-600">
               Panchashil Group works across agriculture and processing,
               import-export trade, product dealership and distribution, and
-              retail. Our objective is to provide quality products and build
-              reliable business partnerships.
+              retail, along with real estate. Our objective is to provide
+              quality services and build reliable business partnerships.
             </p>
           </div>
 
@@ -148,7 +162,7 @@ const Services = () => (
         </h2>
         <p className="mx-auto mb-8 max-w-2xl text-lg text-white/80">
           Talk to us about agricultural products, import and export, dealership,
-          or retail.
+          retail, or real estate opportunities.
         </p>
         <Link
           to="/contact"

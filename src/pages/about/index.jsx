@@ -5,6 +5,7 @@ import AgricultureImage from "../../assets/agriculture-photo.jpg";
 import ImportExportImage from "../../assets/trade-photo.jpg";
 import DistributionImage from "../../assets/distribution-photo.jpg";
 import RetailImage from "../../assets/retail-photo.jpg";
+import RealEstateImage from "../../assets/real-estate-photo.jpg";
 
 const businessAreas = [
   {
@@ -35,6 +36,13 @@ const businessAreas = [
     image: RetailImage,
     alt: "Clothing displayed in a retail shop",
   },
+  {
+    title: "Real Estate",
+    description:
+      "We pursue real estate opportunities through property development, construction, and property-related transactions.",
+    image: RealEstateImage,
+    alt: "Modern residential property",
+  },
 ];
 
 const About = () => (
@@ -55,7 +63,7 @@ const About = () => (
           </h1>
           <p className="text-lg leading-relaxed text-white/90 sm:text-xl">
             A diversified business organization serving markets through
-            agriculture, trade, distribution, and retail.
+            agriculture, trade, distribution, retail, and real estate.
           </p>
         </div>
       </section>
@@ -68,7 +76,8 @@ const About = () => (
           <p className="text-lg leading-relaxed text-slate-600 sm:text-xl">
             We are a business organization engaged in agricultural production
             and processing, import and export, product dealership, and retail
-            trading of household goods and clothing. Our objective is to
+            trading of household goods and clothing, as well as real estate.
+            Our objective is to
             provide quality products, develop reliable business partnerships,
             and create sustainable business opportunities through diverse
             commercial activities.
@@ -120,8 +129,8 @@ const About = () => (
             <p className="text-lg leading-relaxed text-white/85">
               To develop a sustainable and diversified business by delivering
               quality agricultural products, facilitating domestic and
-              international trade, and providing reliable products to
-              consumers.
+              international trade, providing reliable products to consumers,
+              and developing responsible real estate opportunities.
             </p>
           </div>
           <img
